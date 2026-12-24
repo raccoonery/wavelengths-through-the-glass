@@ -1,0 +1,41 @@
+{
+  "study": "0004 shortconv vowel prism (Chapter 4 Windows pilot)",
+  "mode": "full",
+  "status": "ok",
+  "started_utc": "2026-12-16T01:43:55.218940+00:00",
+  "finished_utc": "2026-12-16T01:45:30.929341+00:00",
+  "elapsed_seconds": 95.72,
+  "weight_load_seconds": 64.66,
+  "host": "Puget",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.12.1",
+  "priority": "windows:SetPriorityClass_failed",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "gpu_total_vram_mb": 24563.5,
+  "peak_vram_allocated_mb": 9072.6,
+  "peak_vram_reserved_mb": 9338.0,
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "torch_cuda": "12.8",
+    "transformers": "4.57.6",
+    "huggingface_hub": "0.36.2",
+    "gguf": "unknown",
+    "numpy": "2.5.4"
+  },
+  "hf_home": "C:\\hf-cache",
+  "gguf_cached_path": "C:\\hf-cache\\hub\\models--LiquidAI--LFM2.5-1.2B-Instruct-GGUF\\snapshots\\8ed288026e23958ad9dfa92d53ed773a8eee7125\\LFM2.5-1.2B-Instruct-QAD-Q4_0.gguf",
+  "gguf_sha256": "bb741ebb106d543e9de114b843a3d3d73d51c74b5801e69da2abde821a0cb3e1",
+  "parity_vs_ch3_ok": true,
+  "records_count": 43,
+  "outputs": {
+    "records.jsonl": {
+      "bytes": 96567,
+      "sha256": "0828b37f78066b63bf1634a143ecc96e00894207bf735426ecc1b51f6c90bce0"
+    },
+    "summary.json": {
+      "bytes": 16813,
+      "sha256": "0af21827d72c800344ed0dc8c3a46bbfbf81cce68378af5c54861053a842b999"
+    }
+  }
+}

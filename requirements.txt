@@ -1,0 +1,9 @@
+# Non-PyTorch pure-Python dependencies for Chapter 4 (Windows & Linux).
+# Install CUDA PyTorch FIRST so pip does not pull the CPU-only Windows wheel:
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+# Then:
+#   pip install -r requirements.txt
+transformers>=4.57.0
+huggingface_hub>=0.25.0
+gguf>=0.14.0
+numpy>=1.26.0

@@ -1,0 +1,815 @@
+{
+  "mode": "full",
+  "meta": {
+    "record_id": "meta_parity",
+    "kind": "meta",
+    "mode": "full",
+    "model_id": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "gguf_repo": "LiquidAI/LFM2.5-1.2B-Instruct-GGUF",
+    "gguf_file": "LFM2.5-1.2B-Instruct-QAD-Q4_0.gguf",
+    "gguf_sha256": "bb741ebb106d543e9de114b843a3d3d73d51c74b5801e69da2abde821a0cb3e1",
+    "n_layers": 16,
+    "layer_types": [
+      "conv",
+      "conv",
+      "attn",
+      "conv",
+      "conv",
+      "attn",
+      "conv",
+      "conv",
+      "attn",
+      "conv",
+      "attn",
+      "conv",
+      "attn",
+      "conv",
+      "attn",
+      "conv"
+    ],
+    "attn_layers": [
+      2,
+      5,
+      8,
+      10,
+      12,
+      14
+    ],
+    "conv_layers": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      15
+    ],
+    "early_conv_layers": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "n_heads": 32,
+    "head_dim": 64,
+    "prompts": {
+      "C2": "Bafoni zu gado zik fu sapela neri kut ku fomakuna vi moga: zu senamaze zu dakuro ki K voku zu zafiri tana, zi zu sapela tana ki fu gado o jun.",
+      "C5": "Befoni zu gedo zik fu sepale nari kut ku fomekune vi moge: zu sanemeza zu dekuro ki K voku zu zefiri tene, zi zu sepale tene ki fu gedo o jun.",
+      "C6": "Bifona zu gido zak fu sipeli nera kut ku fomikuni va mogi: zu senimize zu dikuro ka K voku zu zifara tini, za zu sipeli tini ka fu gido o jun."
+    },
+    "len_C2": 238,
+    "len_C5": 238,
+    "len_C6": 238,
+    "c6_same_len": true,
+    "diff_pos": [
+      176,
+      177,
+      180,
+      181,
+      185,
+      186,
+      188,
+      193,
+      194,
+      195,
+      198,
+      201,
+      202,
+      203,
+      205,
+      206,
+      213,
+      214,
+      217,
+      222,
+      223,
+      225,
+      228,
+      229
+    ],
+    "passage_span": [
+      176,
+      229
+    ],
+    "tail_identical_tokens": 8,
+    "c2_tokens": [
+      "B",
+      "S",
+      "Water",
+      "M",
+      "Sh",
+      "L",
+      "Vo",
+      "Light",
+      "Sound",
+      "Fish",
+      "Ch",
+      "Son"
+    ],
+    "c5_tokens": [
+      "A",
+      "Se",
+      "Z",
+      "I",
+      "Die",
+      "It",
+      "To",
+      "San",
+      "We",
+      "V",
+      "D",
+      "Deep"
+    ],
+    "DC_2": 1.261866,
+    "DC_5": -0.426022,
+    "DC_6": 0.761226,
+    "DC_gap": 1.687888,
+    "ch3_ref": {
+      "DC_2": 1.2618651390075684,
+      "DC_5": -0.4260213375091553,
+      "DC_gap": 1.6878864765167236,
+      "err_DC_2": 1e-06,
+      "err_DC_5": 0.0,
+      "parity_ok": true
+    },
+    "inert_err_single": 0.0,
+    "inert_err_group": 0.0,
+    "seed": 20261215,
+    "ts_utc": "2026-12-16T01:45:04.514608+00:00"
+  },
+  "top8_c2c5_heads": [
+    {
+      "layer": 12,
+      "head": 24,
+      "rec_last": 0.2633,
+      "nats_last": 0.4445,
+      "rec_all": 0.2577,
+      "nats_all": 0.4349
+    },
+    {
+      "layer": 14,
+      "head": 26,
+      "rec_last": 0.2166,
+      "nats_last": 0.3655,
+      "rec_all": 0.2166,
+      "nats_all": 0.3656
+    },
+    {
+      "layer": 2,
+      "head": 21,
+      "rec_last": -0.0044,
+      "nats_last": -0.0075,
+      "rec_all": 0.2081,
+      "nats_all": 0.3512
+    },
+    {
+      "layer": 10,
+      "head": 9,
+      "rec_last": 0.1496,
+      "nats_last": 0.2524,
+      "rec_all": 0.1682,
+      "nats_all": 0.2838
+    },
+    {
+      "layer": 5,
+      "head": 7,
+      "rec_last": -0.0013,
+      "nats_last": -0.0023,
+      "rec_all": 0.111,
+      "nats_all": 0.1874
+    },
+    {
+      "layer": 2,
+      "head": 11,
+      "rec_last": 0.0079,
+      "nats_last": 0.0133,
+      "rec_all": 0.0976,
+      "nats_all": 0.1648
+    },
+    {
+      "layer": 14,
+      "head": 5,
+      "rec_last": 0.0935,
+      "nats_last": 0.1577,
+      "rec_all": 0.0933,
+      "nats_all": 0.1575
+    },
+    {
+      "layer": 14,
+      "head": 27,
+      "rec_last": 0.0928,
+      "nats_last": 0.1567,
+      "rec_all": 0.0932,
+      "nats_all": 0.1573
+    }
+  ],
+  "best_conv_layer": 0,
+  "group_patches": [
+    {
+      "record_id": "group_patch:early_conv_all",
+      "kind": "group_patch",
+      "group": "early_conv_all",
+      "direction": "C2->C5",
+      "component": "mixer",
+      "layers": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "DC": 0.6916,
+      "nats": 1.1176,
+      "rec": 0.6621
+    },
+    {
+      "record_id": "group_patch:early_attn_all",
+      "kind": "group_patch",
+      "group": "early_attn_all",
+      "direction": "C2->C5",
+      "component": "mixer",
+      "layers": [
+        2,
+        5,
+        8
+      ],
+      "DC": 0.7579,
+      "nats": 1.184,
+      "rec": 0.7014
+    },
+    {
+      "record_id": "group_patch:early_ffn_all",
+      "kind": "group_patch",
+      "group": "early_ffn_all",
+      "direction": "C2->C5",
+      "component": "ffn",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "DC": 0.6911,
+      "nats": 1.1171,
+      "rec": 0.6619
+    },
+    {
+      "record_id": "group_patch:late_attn_all",
+      "kind": "group_patch",
+      "group": "late_attn_all",
+      "direction": "C2->C5",
+      "component": "mixer",
+      "layers": [
+        10,
+        12,
+        14
+      ],
+      "DC": 1.1815,
+      "nats": 1.6076,
+      "rec": 0.9524
+    },
+    {
+      "record_id": "group_patch:late_conv_all",
+      "kind": "group_patch",
+      "group": "late_conv_all",
+      "direction": "C2->C5",
+      "component": "mixer",
+      "layers": [
+        11,
+        13,
+        15
+      ],
+      "DC": 0.1801,
+      "nats": 0.6061,
+      "rec": 0.3591
+    },
+    {
+      "record_id": "group_patch:all_conv_all",
+      "kind": "group_patch",
+      "group": "all_conv_all",
+      "direction": "C2->C5",
+      "component": "mixer",
+      "layers": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "DC": 0.8035,
+      "nats": 1.2296,
+      "rec": 0.7285
+    },
+    {
+      "record_id": "group_patch:all_attn_all",
+      "kind": "group_patch",
+      "group": "all_attn_all",
+      "direction": "C2->C5",
+      "component": "mixer",
+      "layers": [
+        2,
+        5,
+        8,
+        10,
+        12,
+        14
+      ],
+      "DC": 1.2623,
+      "nats": 1.6883,
+      "rec": 1.0002
+    },
+    {
+      "record_id": "group_patch:early_conv_all_rev",
+      "kind": "group_patch",
+      "group": "early_conv_all_rev",
+      "direction": "C5->C2",
+      "component": "mixer",
+      "layers": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "DC": 0.5054,
+      "nats": 0.7565,
+      "rec": 0.4482
+    },
+    {
+      "record_id": "group_patch:late_attn_all_rev",
+      "kind": "group_patch",
+      "group": "late_attn_all_rev",
+      "direction": "C5->C2",
+      "component": "mixer",
+      "layers": [
+        10,
+        12,
+        14
+      ],
+      "DC": -0.3853,
+      "nats": 1.6472,
+      "rec": 0.9759
+    },
+    {
+      "record_id": "group_patch:ch3_top3_heads",
+      "kind": "group_patch",
+      "group": "ch3_top3_heads",
+      "direction": "C2->C5",
+      "component": "heads",
+      "heads": [
+        "L14H10",
+        "L10H9",
+        "L12H25"
+      ],
+      "DC": -0.0374,
+      "nats": 0.3886,
+      "rec": 0.2302
+    }
+  ],
+  "gen_arms": [
+    {
+      "record_id": "gen_arm:base_C2",
+      "kind": "gen_arm",
+      "name": "base_C2",
+      "arm_seed": 20261215,
+      "n_flights": 64,
+      "max_new_tokens": 96,
+      "elapsed_s": 1.7,
+      "hooks_spec": [],
+      "tongues_count": 22,
+      "tongues_rate": 0.3438,
+      "novel_vowels_all": {
+        "a": 278,
+        "e": 336,
+        "i": 226,
+        "o": 155,
+        "u": 94
+      },
+      "novel_vowels_tongues": {
+        "a": 131,
+        "e": 23,
+        "i": 59,
+        "o": 32,
+        "u": 52
+      },
+      "novel_a_over_ae_all": 0.4528,
+      "novel_a_over_ae_tongues": 0.8506
+    },
+    {
+      "record_id": "gen_arm:base_C5",
+      "kind": "gen_arm",
+      "name": "base_C5",
+      "arm_seed": 20262224,
+      "n_flights": 64,
+      "max_new_tokens": 96,
+      "elapsed_s": 1.78,
+      "hooks_spec": [],
+      "tongues_count": 17,
+      "tongues_rate": 0.2656,
+      "novel_vowels_all": {
+        "a": 250,
+        "e": 386,
+        "i": 210,
+        "o": 147,
+        "u": 95
+      },
+      "novel_vowels_tongues": {
+        "a": 89,
+        "e": 48,
+        "i": 48,
+        "o": 30,
+        "u": 37
+      },
+      "novel_a_over_ae_all": 0.3931,
+      "novel_a_over_ae_tongues": 0.6496
+    },
+    {
+      "record_id": "gen_arm:patch_early_convs_all",
+      "kind": "gen_arm",
+      "name": "patch_early_convs_all",
+      "arm_seed": 20263233,
+      "n_flights": 64,
+      "max_new_tokens": 96,
+      "elapsed_s": 1.25,
+      "hooks_spec": [
+        {
+          "kind": "mixer_all",
+          "layer": 0
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 1
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 3
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 4
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 6
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 7
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 9
+        }
+      ],
+      "tongues_count": 6,
+      "tongues_rate": 0.0938,
+      "novel_vowels_all": {
+        "a": 224,
+        "e": 400,
+        "i": 206,
+        "o": 189,
+        "u": 96
+      },
+      "novel_vowels_tongues": {
+        "a": 38,
+        "e": 14,
+        "i": 16,
+        "o": 12,
+        "u": 10
+      },
+      "novel_a_over_ae_all": 0.359,
+      "novel_a_over_ae_tongues": 0.7308
+    },
+    {
+      "record_id": "gen_arm:patch_all_convs_all",
+      "kind": "gen_arm",
+      "name": "patch_all_convs_all",
+      "arm_seed": 20264242,
+      "n_flights": 64,
+      "max_new_tokens": 96,
+      "elapsed_s": 1.3,
+      "hooks_spec": [
+        {
+          "kind": "mixer_all",
+          "layer": 0
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 1
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 3
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 4
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 6
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 7
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 9
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 11
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 13
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 15
+        }
+      ],
+      "tongues_count": 6,
+      "tongues_rate": 0.0938,
+      "novel_vowels_all": {
+        "a": 235,
+        "e": 442,
+        "i": 232,
+        "o": 171,
+        "u": 82
+      },
+      "novel_vowels_tongues": {
+        "a": 33,
+        "e": 24,
+        "i": 15,
+        "o": 7,
+        "u": 9
+      },
+      "novel_a_over_ae_all": 0.3471,
+      "novel_a_over_ae_tongues": 0.5789
+    },
+    {
+      "record_id": "gen_arm:patch_best_conv_L00",
+      "kind": "gen_arm",
+      "name": "patch_best_conv_L00",
+      "arm_seed": 20265251,
+      "n_flights": 64,
+      "max_new_tokens": 96,
+      "elapsed_s": 1.25,
+      "hooks_spec": [
+        {
+          "kind": "mixer_all",
+          "layer": 0
+        }
+      ],
+      "tongues_count": 14,
+      "tongues_rate": 0.2188,
+      "novel_vowels_all": {
+        "a": 241,
+        "e": 386,
+        "i": 220,
+        "o": 171,
+        "u": 119
+      },
+      "novel_vowels_tongues": {
+        "a": 68,
+        "e": 25,
+        "i": 44,
+        "o": 39,
+        "u": 44
+      },
+      "novel_a_over_ae_all": 0.3844,
+      "novel_a_over_ae_tongues": 0.7312
+    },
+    {
+      "record_id": "gen_arm:patch_ch3_top3_heads",
+      "kind": "gen_arm",
+      "name": "patch_ch3_top3_heads",
+      "arm_seed": 20266260,
+      "n_flights": 64,
+      "max_new_tokens": 96,
+      "elapsed_s": 1.2,
+      "hooks_spec": [
+        {
+          "kind": "heads_all",
+          "layer": 10,
+          "heads": [
+            9
+          ]
+        },
+        {
+          "kind": "heads_all",
+          "layer": 12,
+          "heads": [
+            25
+          ]
+        },
+        {
+          "kind": "heads_all",
+          "layer": 14,
+          "heads": [
+            10
+          ]
+        }
+      ],
+      "tongues_count": 11,
+      "tongues_rate": 0.1719,
+      "novel_vowels_all": {
+        "a": 202,
+        "e": 392,
+        "i": 191,
+        "o": 161,
+        "u": 85
+      },
+      "novel_vowels_tongues": {
+        "a": 48,
+        "e": 41,
+        "i": 33,
+        "o": 25,
+        "u": 27
+      },
+      "novel_a_over_ae_all": 0.3401,
+      "novel_a_over_ae_tongues": 0.5393
+    },
+    {
+      "record_id": "gen_arm:patch_c2c5_top3_heads",
+      "kind": "gen_arm",
+      "name": "patch_c2c5_top3_heads",
+      "arm_seed": 20267269,
+      "n_flights": 64,
+      "max_new_tokens": 96,
+      "elapsed_s": 1.55,
+      "hooks_spec": [
+        {
+          "kind": "heads_all",
+          "layer": 2,
+          "heads": [
+            21
+          ]
+        },
+        {
+          "kind": "heads_all",
+          "layer": 12,
+          "heads": [
+            24
+          ]
+        },
+        {
+          "kind": "heads_all",
+          "layer": 14,
+          "heads": [
+            26
+          ]
+        }
+      ],
+      "tongues_count": 16,
+      "tongues_rate": 0.25,
+      "novel_vowels_all": {
+        "a": 228,
+        "e": 368,
+        "i": 198,
+        "o": 161,
+        "u": 100
+      },
+      "novel_vowels_tongues": {
+        "a": 73,
+        "e": 54,
+        "i": 33,
+        "o": 33,
+        "u": 37
+      },
+      "novel_a_over_ae_all": 0.3826,
+      "novel_a_over_ae_tongues": 0.5748
+    },
+    {
+      "record_id": "gen_arm:patch_c2c5_top8_heads",
+      "kind": "gen_arm",
+      "name": "patch_c2c5_top8_heads",
+      "arm_seed": 20268278,
+      "n_flights": 64,
+      "max_new_tokens": 96,
+      "elapsed_s": 1.27,
+      "hooks_spec": [
+        {
+          "kind": "heads_all",
+          "layer": 2,
+          "heads": [
+            21,
+            11
+          ]
+        },
+        {
+          "kind": "heads_all",
+          "layer": 5,
+          "heads": [
+            7
+          ]
+        },
+        {
+          "kind": "heads_all",
+          "layer": 10,
+          "heads": [
+            9
+          ]
+        },
+        {
+          "kind": "heads_all",
+          "layer": 12,
+          "heads": [
+            24
+          ]
+        },
+        {
+          "kind": "heads_all",
+          "layer": 14,
+          "heads": [
+            26,
+            5,
+            27
+          ]
+        }
+      ],
+      "tongues_count": 15,
+      "tongues_rate": 0.2344,
+      "novel_vowels_all": {
+        "a": 200,
+        "e": 314,
+        "i": 171,
+        "o": 154,
+        "u": 82
+      },
+      "novel_vowels_tongues": {
+        "a": 68,
+        "e": 52,
+        "i": 27,
+        "o": 23,
+        "u": 40
+      },
+      "novel_a_over_ae_all": 0.3891,
+      "novel_a_over_ae_tongues": 0.5667
+    },
+    {
+      "record_id": "gen_arm:patch_late_attn_ladder",
+      "kind": "gen_arm",
+      "name": "patch_late_attn_ladder",
+      "arm_seed": 20269287,
+      "n_flights": 64,
+      "max_new_tokens": 96,
+      "elapsed_s": 1.22,
+      "hooks_spec": [
+        {
+          "kind": "mixer_all",
+          "layer": 10
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 12
+        },
+        {
+          "kind": "mixer_all",
+          "layer": 14
+        }
+      ],
+      "tongues_count": 20,
+      "tongues_rate": 0.3125,
+      "novel_vowels_all": {
+        "a": 234,
+        "e": 336,
+        "i": 166,
+        "o": 157,
+        "u": 93
+      },
+      "novel_vowels_tongues": {
+        "a": 116,
+        "e": 72,
+        "i": 47,
+        "o": 37,
+        "u": 58
+      },
+      "novel_a_over_ae_all": 0.4105,
+      "novel_a_over_ae_tongues": 0.617
+    }
+  ]
+}
